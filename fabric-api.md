@@ -8,6 +8,13 @@ PeaksManager uses these official FabricMC builds when an installed mod requires 
   "id": "fabric-api",
   "releases": [
     {
+      "minecraft": "~26.4",
+      "version": "0.169.2+26.4",
+      "publishedAt": "2026-12-07T14:33:59Z",
+      "url": "https://github.com/FabricMC/fabric-api/releases/download/0.169.2%2B26.4/fabric-api-0.169.2%2B26.4.jar",
+      "sha256": "ead38b1936a284ca358090ed51bfb477d33f66314e7f717b6794e556a3c08f14"
+    },
+    {
       "minecraft": "26.2",
       "version": "0.161.0+26.2",
       "publishedAt": "2026-09-18T17:31:30Z",
