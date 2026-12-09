@@ -9,6 +9,13 @@ PeaksManager uses this file to find the newest compatible JAR. Add future releas
   "releases": [
     {
       "minecraft": "~26.4",
+      "version": "1.2.1",
+      "publishedAt": "2026-12-09T16:25:03Z",
+      "url": "https://github.com/Peaks2000/PeaksManager/releases/download/v1.2.1/peaksmanager-1.2.1.jar",
+      "sha256": "623755d591ae584d46453e2a6f14f6cd4aca78aa5361b96711bc6fc4ad0d2e79"
+    },
+    {
+      "minecraft": "~26.4",
       "version": "1.4.1",
       "publishedAt": "2026-12-08T19:14:34Z",
       "url": "https://github.com/Peaks2000/PeaksManager/releases/download/v1.4.1/peaksmanager-1.4.1.jar",
